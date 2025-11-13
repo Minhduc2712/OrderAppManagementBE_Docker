@@ -1,0 +1,13 @@
+
+
+# Git
+.git/
+.gitignore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Ignore MySQL data files
+docker/mysql/data/
+
